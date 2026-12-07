@@ -60,7 +60,7 @@ We may update this Privacy Policy from time to time. We will post the revised ve
 
 If you have questions about this Privacy Policy or our data practices, please contact us at:
 
-**Email:** [theberhart82@gmail.com]  
+**Email:** [erhartaviation@gmail.com]  
 **Developer / Company:** Brian Erhart
 
 Thank you for using Wx Station Pro.
