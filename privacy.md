@@ -1,9 +1,13 @@
-# Privacy Policy for [Wx Station Pro]
+# Privacy Policy for Pilot Wx
+
+**Pilot Wx (previously Wx Station Pro)**
 
 **Effective Date:** [Dec 8, 2026]  
-**Last Updated:** [Dec 17, 2026]
+**Last Updated:** December 22, 2026
 
-Wx Station Pro (“we,” “our,” or “us”) provides weather forecasts and airport information to the general public and aviation users. This Privacy Policy explains what information we collect, how we use it, and your choices.
+The current Privacy Policy is published at [https://flypilotwx.com/privacy](https://flypilotwx.com/privacy). This page remains available for older app versions.
+
+Pilot Wx (“we,” “our,” or “us”) provides weather forecasts and airport information to the general public and aviation users. This Privacy Policy explains what information we collect, how we use it, and your choices.
 
 ## Information We Collect
 
@@ -82,7 +86,7 @@ If you are in a region with additional privacy rights (such as the European Econ
 
 ## Children’s Privacy
 
-Wx Station Pro is not directed at children under 13 (or the applicable age in your region). We do not knowingly collect personal information from children.
+Pilot Wx is not directed at children under 13 (or the applicable age in your region). We do not knowingly collect personal information from children.
 
 ## Changes to This Policy
 
@@ -95,4 +99,4 @@ If you have questions about this Privacy Policy or our data practices, please co
 **Email:** [erhartaviation@gmail.com]  
 **Developer / Company:** Erhart Aviation Services LLC
 
-Thank you for using Wx Station Pro.
+Thank you for using Pilot Wx.
